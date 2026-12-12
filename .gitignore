@@ -1,6 +1,6 @@
 .venv/
 .DS_Store
-.idea/misc.xml
+.idea/
 .local/
 **/bin/
 **/gen/
